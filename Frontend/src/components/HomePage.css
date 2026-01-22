@@ -1,0 +1,41 @@
+.home-container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.home-header {
+  background-color: #ff5722;
+  color: white;
+  padding: 40px 20px;
+  border-radius: 12px;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.specials {
+  margin-top: 30px;
+  background: #fff3e0;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.specials ul {
+  list-style: none;
+  padding: 0;
+}
+
+.specials li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.home-footer {
+  margin-top: 40px;
+  font-size: 16px;
+  color: #555;
+}

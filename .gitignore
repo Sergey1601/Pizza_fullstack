@@ -1,0 +1,164 @@
+# ============================================
+# ОС Windows и системные файлы
+# ============================================
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.lnk
+
+# ============================================
+# Visual Studio / .NET Core
+# ============================================
+## Папки сборки
+[Bb]in/
+[Oo]bj/
+out/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## Файлы пользователя
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Папки VS
+.vs/
+.vscode/
+.idea/
+
+## Файлы запуска
+*.exe
+*.dll
+*.pdb
+*.cache
+*.config
+
+## Результаты тестов
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## Резервные копии
+*.[Cc]ache
+*.bak
+*.tmp
+*.temp
+
+## Служебные файлы
+_ReSharper*/
+*.resharper
+[Tt]humbs.db
+
+## Пакеты NuGet
+packages/
+*.nupkg
+.nuget/
+NuGet.exe
+
+# ============================================
+# Node.js / React / JavaScript
+# ============================================
+## Зависимости
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Сборка
+dist/
+build/
+.next/
+out/
+
+## Coverage
+coverage/
+.nyc_output/
+
+## Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# ============================================
+# Базы данных
+# ============================================
+## Файлы БД
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+## Дампы (кроме тех, что в папке database/)
+!database/*.sql
+*.dump
+*.backup
+
+# ============================================
+# Конфигурационные файлы с секретами
+# ============================================
+## ASP.NET Core
+appsettings.Development.json
+appsettings.local.json
+appsettings.Secrets.json
+*[Ss]ecrets*.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Example.json
+
+## Другие конфиги
+secrets.json
+config.local.json
+connectionstrings.config
+
+# ============================================
+# Логи
+# ============================================
+*.log
+logs/
+
+# ============================================
+# Временные файлы
+# ============================================
+*.tmp
+*.temp
+.temp/
+temp/
+
+# ============================================
+# Документация (опционально)
+# ============================================
+docs/_build/
+_site/
+
+# ============================================
+# Прочее
+# ============================================
+## Файлы проектов JetBrains Rider
+*.sln.iml
+
+## Файлы проектов VS Code
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+## Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
